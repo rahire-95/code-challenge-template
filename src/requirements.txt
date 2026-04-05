@@ -17,7 +17,7 @@ Jinja2==3.1.2
 jsonschema==4.17.3
 lazy-object-proxy==1.9.0
 MarkupSafe==2.1.2
-marshmallow==3.19.0
+marshmallow==3.26.2
 marshmallow-sqlalchemy==0.29.0
 mccabe==0.7.0
 mypy-extensions==1.0.0
